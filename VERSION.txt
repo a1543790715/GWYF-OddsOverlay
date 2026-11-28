@@ -1,0 +1,11 @@
+﻿GWYF Odds Overlay v1.0
+======================
+
+Mod       : 赌场胜率悬浮窗 (Gamble With Your Friends)
+DLL       : mod\GwyfOddsOverlay.dll
+Build     : 2026-11-28
+Engine    : Unity 6000.3.6f1 (Mono)
+Game build: 2b21dcf53d9b49fc86e73f8202aa4db7
+
+说明: 这是针对上面这个游戏版本编译的。如果游戏大更新后某些机器读不到数据,
+      悬浮窗会显示 “n/a” 而不是崩溃; 重新编译源码即可适配。

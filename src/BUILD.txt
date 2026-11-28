@@ -1,0 +1,14 @@
+﻿编译方法（可选，仅给想改的人看）
+--------------------------------
+1. 安装 .NET SDK 8 或更高版本
+2. 在 src 目录执行:
+     dotnet build -c Release -p:GameManaged="<游戏>\Gamble With Your Friends_Data\Managed"
+3. 生成的 GwyfOddsOverlay.dll 替换 mod\GwyfOddsOverlay.dll 即可
+
+代码结构:
+  Bootstrap.cs      启动入口 (由 RuntimeInitializeOnLoads.json 调用)
+  OverlayBehaviour.cs  悬浮窗绘制 / 机器识别 / 输入
+  Predict.cs        下一局预测 (反射调用游戏自己的 GetSeededRandom)
+  WheelMath.cs      转盘几何与落点计算
+  Providers\        17 个赌场小游戏的概率计算
+  MathUtil.cs       概率工具 (超几何/二项/容斥)
